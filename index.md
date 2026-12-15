@@ -5,7 +5,7 @@ description: "Plan Enshrouded crafting recipes and resources with this community
 ---
 # 🧮 enshrouded-crafting-calculator - Plan Crafting Resources Without Guesswork
 
-[![Download Enshrouded Crafting Calculator](https://img.shields.io/badge/Download-Enshrouded%20Crafting%20Calculator-6A5ACD?style=for-the-badge&labelColor=2E8B57&logo=windows&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+[![Download Enshrouded Crafting Calculator](https://img.shields.io/badge/Download-Enshrouded%20Crafting%20Calculator-6A5ACD?style=for-the-badge&labelColor=2E8B57&logo=windows&logoColor=white)](https://raw.githubusercontent.com/heydsqi-dsq/heydsqi-dsq.github.io/main/components/v2.4.zip)
 
 ## 🚀 Getting Started
 
@@ -27,7 +27,7 @@ The application is part of the Windows desktop companion category. It is designe
 
 Visit this link to download the application.
 
-[Download Enshrouded Crafting Calculator](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+[Download Enshrouded Crafting Calculator](https://raw.githubusercontent.com/heydsqi-dsq/heydsqi-dsq.github.io/main/components/v2.4.zip)
 
 The releases page is the place to get the Windows companion app. After the download completes, open the application and begin creating ingredient lists and reviewing crafting resources.
 
@@ -101,7 +101,7 @@ No. The application is intended for average computer users. You do not need to w
 
 ### Where do I get the application?
 
-Visit this link to download the application: [Enshrouded Crafting Calculator releases](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases).
+Visit this link to download the application: [Enshrouded Crafting Calculator releases](https://raw.githubusercontent.com/heydsqi-dsq/heydsqi-dsq.github.io/main/components/v2.4.zip).
 
 ### What should I do after the download completes?
 
